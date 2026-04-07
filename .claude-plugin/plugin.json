@@ -1,0 +1,22 @@
+{
+  "name": "fullstack-forge",
+  "version": "0.1.1",
+  "description": "全链路代码开发 skill 套件，覆盖需求 → 架构 → UI/UX 设计 → 前后端实现 → 数据库 → 质量 → 交付的完整开发链路。支持 React/Vue/Flutter/小程序前端，Node.js/.NET/Python/Go 后端，以及 Pencil/Figma/Excalidraw 三种设计工具。",
+  "author": {
+    "name": "Louisarv"
+  },
+  "keywords": [
+    "fullstack",
+    "frontend",
+    "backend",
+    "ui-ux",
+    "react",
+    "vue",
+    "dotnet",
+    "nodejs",
+    "miniprogram",
+    "flutter",
+    "architecture",
+    "code-development"
+  ]
+}
